@@ -12,5 +12,5 @@
 
 ## Appendices 
 
-Appendix A: The Command-line interface
-Appendix B: JayBox Specifications
+### Appendix A: The Command-line interface
+### Appendix B: JayBox Specifications
