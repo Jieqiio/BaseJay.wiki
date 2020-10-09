@@ -9,6 +9,7 @@
 ### Chapter 5: Programming with Python
 ### Chapter 6: Programming with C 
 ### Chapter 7: Using BaseJay and compile your Edge Applications
+### Chapter 8: Physical computing with GPIO Pins
 
 ## Appendices 
 
