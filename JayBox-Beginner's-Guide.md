@@ -1,4 +1,4 @@
-How to use your new Industrial EdgeComputer
+# How to use your new Industrial EdgeComputer
 
 ## Contents
 
@@ -11,5 +11,6 @@ How to use your new Industrial EdgeComputer
 ### Chapter 7: Using BaseJay and compile your Edge Applications
 
 ## Appendices 
+
 Appendix A: The Command-line interface
 Appendix B: JayBox Specifications
