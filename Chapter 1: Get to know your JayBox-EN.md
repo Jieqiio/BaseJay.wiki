@@ -45,25 +45,25 @@ We design the 24V full bridge circuit because we saw the wiring mistake keeping 
 
 # The GIPOs
 
-! [](images/JayBox-Motherboard-GPIOeSIm.jpg)
+![](images/JayBox-Motherboard-GPIOeSIm.jpg)
 
 There is a 32-pin IO terminal on the motherboard, the output voltage is 1.8V.
 
 ## Antenna interface
 
-! [](images/JayBox-Motherboard-antena.jpg)
+![](images/JayBox-Motherboard-antena.jpg)
 
 The JayBox motherboard has 3 antenna connectors, one for main antenna, one for diversity antenna and one for GPS .
 
 ## eSIM/Sim card slot
 
-! [](images/JayBox-Motherboard-USB.jpg)
+![](images/JayBox-Motherboard-USB.jpg)
 
 JayBox will have two versions of 4G processing, the standard solution of remote deployment service will use eSIM card mode, there will be no SIM slot, while the development version will have a SIM card slot. eSIM need to be directly in SMT patch, of course you have a strong hands-on ability, you can also solder on, two SIM can only use one.
 
 ## eMMC
 
-! [](images/JayBox-Motherboard-emmc.jpg)
+![](images/JayBox-Motherboard-emmc.jpg)
 
 The JayBox comes standard with a **8GB Toshiba** Industrial Premium** grade **eMMC**, version **5.1**, manufactured using the **15nm** process, with a maximum data transfer speed of **400MB/s** and an industrial operating temperature of **-25 ̊C~85 ̊C
 
@@ -71,7 +71,7 @@ The JayBox comes standard with a **8GB Toshiba** Industrial Premium** grade **eM
 
 ## Network Interface
 
-! [](images/JayBox-Motherboard-Ports.jpg)
+![](images/JayBox-Motherboard-Ports.jpg)
 
 The JayBox motherboard comes standard with two Gigabit Ethernet ports, using two **HanRun** transformer-ready network interfaces **HR911130C**, with **QCA8337**, to enhance high-speed network configuration. The one near the 24V connector is a WAN port for connecting to the external network and the other is a LAN port for connecting to devices.
 
