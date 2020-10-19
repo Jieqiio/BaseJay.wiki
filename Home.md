@@ -20,6 +20,9 @@
 ### 附录A：命令行界面
 ### 附录B：JayBox 主板规格÷
 
+---------
+
+
 # How to use your new Industrial EdgeComputer
 
 ## Contents
