@@ -94,6 +94,74 @@ ubi2:appfs               15.2M     24.0K     15.2M   0% /vendor/app
 ubi2:datafs              63.6M     10.4M     53.2M  16% /vendor/data
 ubi0:cachefs             58.3M     24.0K     55.3M   0% /cache
 ```
+
+### 网络信息
+JayBox主板不带Wifi，含有两个网络端口LAN和WAN，同时自带4G，标准版的主板不带eSIM，用户可以自己使用SIM卡，有没有4G,会体现在**rmnet_data0**这个网络适配器上，以下的的状态说明4G是正常连接中，JayBox检查到eSIM或者SIM卡后，会自动连接。
+
+```shell
+root@localhost:/bin# ifconfig
+bridge0   Link encap:Ethernet  HWaddr 22:0C:E6:EC:B7:4F
+          inet addr:192.168.1.254  Bcast:192.168.1.255  Mask:255.255.255.0
+          inet6 addr: fe80::200c:e6ff:fee9:b44c/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:2770 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:2596 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0
+          RX bytes:231954 (226.5 KiB)  TX bytes:196048 (191.4 KiB)
+
+eth0      Link encap:Ethernet  HWaddr 6E:80:A8:BA:D1:30
+          inet6 addr: fe80::6c80:a8ff:feba:d130/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:3051 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:3701 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:350829 (342.6 KiB)  TX bytes:339391 (331.4 KiB)
+          Interrupt:108
+
+eth0.1    Link encap:Ethernet  HWaddr 6E:80:A8:BA:D1:31
+          inet addr:169.254.4.1  Bcast:169.254.4.255  Mask:255.255.255.0
+          inet6 addr: fe80::6c80:a8ff:feba:d131/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:3051 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:2556 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0
+          RX bytes:295911 (288.9 KiB)  TX bytes:228848 (223.4 KiB)
+
+eth0.3    Link encap:Ethernet  HWaddr 6E:80:A8:BA:D1:33
+          inet addr:169.254.5.1  Bcast:169.254.5.255  Mask:255.255.255.0
+          inet6 addr: fe80::6c80:a8ff:feba:d133/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:1136 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0
+          RX bytes:0 (0.0 B)  TX bytes:65975 (64.4 KiB)
+
+lo        Link encap:Local Loopback
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:33 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:33 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0
+          RX bytes:2604 (2.5 KiB)  TX bytes:2604 (2.5 KiB)
+
+rmnet0    Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
+          UP RUNNING  MTU:2000  Metric:1
+          RX packets:622 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:745 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:81236 (79.3 KiB)  TX bytes:71936 (70.2 KiB)
+
+rmnet_data0 Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
+          inet addr:10.42.120.164  Mask:255.255.255.248
+          inet6 addr: fe80::ea9c:f228:6c01:2574/64 Scope:Link
+          UP RUNNING  MTU:1500  Metric:1
+          RX packets:622 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:745 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:75522 (73.7 KiB)  TX bytes:71936 (70.2 KiB)
+```          
+
 ## 2. 格式化EMMC
 JayBox 标准配备有一颗**8GB Toshiba** 出品的**工业级 Premium** 级别的**eMMC**, 版本是**5.1**, 采用**15nm**工艺制造，最大数据传输速度是**400MB/s** ，工作温度是工业级的 **-25 ̊C~85  ̊C**, 目前的初始化系统没有格式化EMMC，首次使用需要先进行格式化，并制作文件系统后才能挂载使用。
 
