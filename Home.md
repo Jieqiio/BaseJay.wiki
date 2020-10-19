@@ -5,8 +5,8 @@
 
 ### [第一章：了解您的JayBox 主板](https://github.com/Jieqiio/BaseJay/wiki/第一章-认识你的JayBox板子)
 ### [第二章：开始使用您的JayBox 主板（仅需连接以太网电缆，24V电源）](https://github.com/Jieqiio/BaseJay/wiki/第二章-开始使用您的JayBox主板)
-### 第三章：使用你的JayBox 主板
-### 第四章：使用易于编译的BaseJay开始编写程序
+### [第三章：使用你的JayBox 主板](https://github.com/Jieqiio/BaseJay/wiki/第三章-使用你的JayBox主板)
+### [第四章：使用易于编译的BaseJay开始编写程序](https://github.com/Jieqiio/BaseJay/wiki/第四章-使用易于编译的BaseJay开始编写程序)
 ### 第五章：使用用Python编程
 ### 第六章：使用用C语言编程 
 ### 第七章：使用BaseJay并编译你的应用
