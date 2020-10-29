@@ -4,6 +4,8 @@
 
 JayBox 主板是介器互联自主研发硬件及介器互联工业物联网操作系统OS的一款边缘计算网关主板。JayBox也是一款出色的工业物联网边缘计算电脑，一款完全针对工业环境设计的小型、低成本、工业级设备。 无论您是在寻找一个可以用于ADAS项目、工业路由器、MQTT、Modbus和OPC-UA的数据采集设备网关，还是在学习如何编程一个嵌入式设备，或者是在寻找创建自己的电路设计的物理设备，或者是对设计一个新的主板感兴趣，开放的JayBox主板将支持您的每一步，我们有全面的开源的计划，推出包括设计图，电路图，原理图，以及外壳设计。
 
+![JayBox motherboard above](images/JayBox主板正面@1x.png)
+
 JayBox 主板并不是简单的单板电脑，而是一款只针对 EdgeComputing 的指定主板，其含义正如它的名字一样：工业级的 Edgecomputer，全桥路24V电源，杜绝电源反接连接故障，使用高通的网络处理芯片，含有两个1 Gbps以太网口，内置**Qualcomm** 4G 网络和**8G**EMMC。
 
 面向企业客户的Jaybox内置介器互联开发的全功能版Bluejay OS，提供了标准的远程维护功能;同时支持Modbus，OPC-UA及MQTT等多种工业互联协议，满足不同客户的不同需求。
@@ -19,7 +21,8 @@ JayBox 主板并不是简单的单板电脑，而是一款只针对 EdgeComputin
 
 ![JayBox motherboard above](images/JayBox-Motherboard-above.jpg)
 
-上图为EdgeComputer 的概况。
+![JayBox motherboard back](images/JayBox主板背面@1x.png)
+
 
 和其他电脑一样，JayBox EdgeComputer也是由各种不同的组件组成，每一个组件都对它的工作起着一定的作用。第一个重要的部件是板子上侧最大的一个有金属帽的芯片：系统芯片（SoC）。
 
@@ -86,3 +89,6 @@ JayBox 主板标配有两个千兆网口，使用了两颗 **HanRun**自带变�
 
 ## miniUSB
 miniUSB用来初期写入系统信息，也可以作为数据传输使用，没有供电功能。
+
+## 整体的图
+![](images/JayBox主板@0,25x.png）
