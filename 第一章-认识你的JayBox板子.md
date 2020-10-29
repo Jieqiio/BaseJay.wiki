@@ -91,4 +91,5 @@ JayBox 主板标配有两个千兆网口，使用了两颗 **HanRun**自带变�
 miniUSB用来初期写入系统信息，也可以作为数据传输使用，没有供电功能。
 
 ## 整体的图
-![](images/JayBox-motherboard-layout.png）
+
+![](images/JayBox-motherboard-layout.png)
