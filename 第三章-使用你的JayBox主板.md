@@ -316,3 +316,53 @@ Complete documentation for Perl, including FAQ lists, should be found on
 this system using "man perl" or "perldoc perl".  If you have access to the
 Internet, point your browser at http://www.perl.org/, the Perl Home Page.
 ```
+## 5 使用GPIO
+
+#### 5.1 引脚编号
+
+![JayBox motherboard GPIO](images/JayBox-motherboard-gpio-large.png)
+
+
+#### 5.2 使有电平转换：
+
+```bash
+echo 11 > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio11/direction
+echo 1 > /sys/class/gpio/gpio11/value
+```
+
+#### 5.3 打开GPIO0
+
+```bash
+echo 0 > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio0/direction
+echo 1 > /sys/class/gpio/gpio0/value
+```
+
+#### 5.4 关闭GPIO_0
+
+```bash
+echo 0 > /sys/class/gpio/gpio0/value
+```
+#### 5.5 再次打开
+```bash
+echo 1 > /sys/class/gpio/gpio0/value
+```
+## 6. 使用SIM/eSIM
+
+默认情况下系统会自行识别到eSIM或者SIM卡，自动拨号启动，如果没有启动，可以用以下命令检查状态：
+```bash
+cat /dev/smd11 &
+echo -e "at+cfun?\r" > /dev/smd11
+```
+如果输出不是**1**，则需要设置为1，执行：
+```bash
+echo -e "at+cfun=1\r" > /dev/smd11
+```
+如果已经是1了，则用以下命令查询一下当前状态：
+```bash
+echo -e "at+cops?\r" > /dev/smd11
+echo -e "at+cpin?\r" > /dev/smd11
+echo -e "at^sysinfo\r" > /dev/smd11
+echo -e "at+csq\r" > /dev/smd11
+```
