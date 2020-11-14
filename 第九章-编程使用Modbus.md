@@ -88,7 +88,8 @@ docker cp packages/libmodbus $1:/libmodbus \
     && docker cp ./docker_scripts/build-libmodbus.sh $1:/ \
     && docker exec $1 bash -c "/build-libmodbus.sh" \
     && rm -rf build/libmodbus && mkdir build/libmodbus \
-    && docker cp $1:/libmodbus/tests/bandwidth-client build/libmodbus/
+    && docker cp $1:/libmodbus/tests/bandwidth-client build/libmodbus/ \
+    && docker cp $1:/libmodbus/tests/bandwidth-server-one build/libmodbus/ 
 ```
 ### 3.4 编译libmodubs
 #### 3.4.1 编辑测试服务端bandwidth-server-one
@@ -376,9 +377,9 @@ config.status: creating libmodbus.pc
 
 ```bash
 ls build/libmodbus/
-bandwidth-client
+bandwidth-client bandwidth-server-one
 ```
-里面有这么几个程序我们是需要用的*bandwidth-client*.
+里面两个程序我们是需要用的*bandwidth-client*和*bandwidth-server-one*.
 
 ### 3.5 测试modbus编译好的程序
 
