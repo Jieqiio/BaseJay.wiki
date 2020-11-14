@@ -11,15 +11,15 @@
 ### 第六章：使用用C语言编程 
 ### 第七章：使用BaseJay并编译你的应用
 ### 第八章：使用GPIO引脚进行物理计算
-### 第九章：编程使用Modbus。
+### [第九章：编程使用Modbus](https://github.com/Jieqiio/BaseJay/wiki/第九章-编程使用Modbus)
 ### 第十章：编程使用OPC-UA
 ### 第十一章：使用MQTT的编程。
 
 ## 附录 
 
 ### 附录A：命令行界面
-### 附录B：JayBox 主板规格÷
-### 附录C：JayBox主板4G及以太网带宽测试
+### 附录B：JayBox 主板规格
+### [附录C：JayBox主板4G及以太网带宽测试](https://github.com/Jieqiio/BaseJay/wiki/附录C-JayBox主板4G及以太网带宽测试)
 
 ---------
 
